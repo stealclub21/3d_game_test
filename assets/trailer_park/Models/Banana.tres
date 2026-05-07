@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dkojsqu4usydy"]
+
+[ext_resource type="Texture2D" uid="uid://dwbqde4qbfs28" path="res://assets/trailer_park/Textures/Banana.png" id="1_5fnkm"]
+
+[resource]
+resource_name = "Banana"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_5fnkm")
+emission_enabled = true

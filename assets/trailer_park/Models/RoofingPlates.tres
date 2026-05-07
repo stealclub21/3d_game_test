@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cl8a08fehch2k"]
+
+[ext_resource type="Texture2D" uid="uid://cbfupkntkbmdq" path="res://assets/trailer_park/Textures/RoofingPlates.jpg" id="1_qerx3"]
+
+[resource]
+resource_name = "RoofingPlates"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_qerx3")
+emission_enabled = true

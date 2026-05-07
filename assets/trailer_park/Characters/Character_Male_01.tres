@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cqqeayt663jxf"]
+
+[ext_resource type="Texture2D" uid="uid://c3fpvqru154d6" path="res://assets/trailer_park/Characters/Character_Male_01.png" id="1_l5e6l"]
+
+[resource]
+resource_name = "Character_Male_01"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_l5e6l")
+emission_enabled = true

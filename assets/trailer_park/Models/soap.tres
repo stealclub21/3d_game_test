@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bhvw6il30vnfg"]
+
+[ext_resource type="Texture2D" uid="uid://1vpli2jjnw4c" path="res://assets/trailer_park/Textures/soap.png" id="1_erqso"]
+
+[resource]
+resource_name = "soap"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_erqso")
+emission_enabled = true

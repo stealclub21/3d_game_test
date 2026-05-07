@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://n5wl6l4kgjft"]
+
+[ext_resource type="Texture2D" uid="uid://cauoxbqog7p1l" path="res://assets/trailer_park/Textures/toothpaste_brush.png" id="1_ndur3"]
+
+[resource]
+resource_name = "toothpaste_brush"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_ndur3")
+emission_enabled = true

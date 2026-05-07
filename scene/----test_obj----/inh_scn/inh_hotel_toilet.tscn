@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://duga1jnb52r1o"]
+
+[ext_resource type="PackedScene" uid="uid://dtcry0c4ps7l6" path="res://assets/hotel/source_fbx/hotel_toilet.fbx" id="1_dga6y"]
+
+[node name="hotel_toilet" unique_id=1859502869 instance=ExtResource("1_dga6y")]

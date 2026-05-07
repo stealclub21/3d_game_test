@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://klrn27pqd8mg"]
+
+[ext_resource type="Texture2D" uid="uid://cwsalxldb0q7q" path="res://assets/trailer_park/Textures/Watering_can.png" id="1_5okkq"]
+
+[resource]
+resource_name = "Watering_can"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_5okkq")
+emission_enabled = true

@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bk01koosf2ogc"]
+
+[ext_resource type="Texture2D" uid="uid://dysor43o43aa3" path="res://assets/trailer_park/Textures/Metal_Fence.png" id="1_4ijmn"]
+
+[resource]
+resource_name = "Metal_Fence"
+transparency = 4
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_4ijmn")
+emission_enabled = true

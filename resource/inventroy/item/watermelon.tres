@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="Item" format=3 uid="uid://ci0suxm58jmhr"]
+
+[ext_resource type="Script" uid="uid://bsbxvq0kowegu" path="res://script/inventory/data/item.gd" id="1_vu63c"]
+[ext_resource type="Texture2D" uid="uid://cnn3vt8wpg1f2" path="res://assets/_test/item_icon/watermelon.png" id="2_vu63c"]
+
+[resource]
+script = ExtResource("1_vu63c")
+name = "watermelon"
+texutre = ExtResource("2_vu63c")
+metadata/_custom_type_script = "uid://bsbxvq0kowegu"

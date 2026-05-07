@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://c0ja1hbhbm13g"]
+
+[ext_resource type="Texture2D" uid="uid://bgagur0w7g6je" path="res://assets/trailer_park/Textures/Shelf.png" id="1_8v1gh"]
+
+[resource]
+resource_name = "Shelf"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_8v1gh")
+emission_enabled = true

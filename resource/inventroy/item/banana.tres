@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="Item" format=3 uid="uid://chfob1mw4w7ci"]
+
+[ext_resource type="Script" uid="uid://bsbxvq0kowegu" path="res://script/inventory/data/item.gd" id="1_18dtc"]
+[ext_resource type="Texture2D" uid="uid://d1g8l1govxjl1" path="res://assets/_test/item_icon/banana.png" id="2_18dtc"]
+
+[resource]
+script = ExtResource("1_18dtc")
+name = "banana"
+texutre = ExtResource("2_18dtc")
+metadata/_custom_type_script = "uid://bsbxvq0kowegu"

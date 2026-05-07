@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dj7cfpidg06l"]
+
+[ext_resource type="Texture2D" uid="uid://bkm2o4pwso76o" path="res://assets/trailer_park/Textures/Grass.jpg" id="1_6wxpi"]
+
+[resource]
+resource_name = "Grass"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_6wxpi")
+emission_enabled = true

@@ -1,0 +1,26 @@
+[gd_scene load_steps=2 format=3 uid="uid://cyx8njvikj87m"]
+
+[ext_resource type="Script" uid="uid://b367e6qy8d5cr" path="res://script/inventory/gui/item_gui.gd" id="1_nfpp2"]
+
+[node name="item_gui" type="Control"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 3
+anchors_preset = 0
+offset_right = 64.0
+offset_bottom = 64.0
+script = ExtResource("1_nfpp2")
+
+[node name="item_texture" type="Sprite2D" parent="."]
+position = Vector2(32, 32)
+scale = Vector2(0.25, 0.25)
+
+[node name="Label" type="Label" parent="."]
+texture_filter = 5
+layout_mode = 0
+offset_left = 45.0
+offset_top = -1.0
+offset_right = 85.0
+offset_bottom = 22.0
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+text = "x99"

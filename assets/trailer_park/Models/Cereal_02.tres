@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://7v4470syc5no"]
+
+[ext_resource type="Texture2D" uid="uid://8ds3x6veadpf" path="res://assets/trailer_park/Textures/Cereal_02.png" id="1_cpe5n"]
+
+[resource]
+resource_name = "Cereal_02"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_cpe5n")
+emission_enabled = true

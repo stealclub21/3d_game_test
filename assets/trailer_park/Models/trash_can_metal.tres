@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://uag6cfrprpdy"]
+
+[ext_resource type="Texture2D" uid="uid://bvf3ljoa70eli" path="res://assets/trailer_park/Textures/trash_can_metal.png" id="1_d6e3o"]
+
+[resource]
+resource_name = "trash_can_metal"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_d6e3o")
+emission_enabled = true

@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dghih5cqd6yul"]
+
+[ext_resource type="Texture2D" uid="uid://tf6ndny5ne6u" path="res://assets/trailer_park/Textures/stewpot.png" id="1_hd4ci"]
+
+[resource]
+resource_name = "stewpot"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_hd4ci")
+emission_enabled = true

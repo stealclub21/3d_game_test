@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dqmqty02ml2qc"]
+
+[ext_resource type="Texture2D" uid="uid://dsjkmnh7s5rnm" path="res://assets/trailer_park/Textures/Curtain.png" id="1_w4qhc"]
+
+[resource]
+resource_name = "Curtain"
+transparency = 4
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_w4qhc")
+emission_enabled = true

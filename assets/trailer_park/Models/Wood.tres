@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://ckio4kmsbushs"]
+
+[ext_resource type="Texture2D" uid="uid://b3lnnkeadqfay" path="res://assets/trailer_park/Textures/Wood.jpg" id="1_eijxr"]
+
+[resource]
+resource_name = "Wood"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_eijxr")
+emission_enabled = true

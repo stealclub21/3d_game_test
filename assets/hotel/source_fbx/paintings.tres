@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://b1y17wbqpe2i"]
+
+[resource]
+resource_name = "paintings"
+vertex_color_use_as_albedo = true
+emission_enabled = true

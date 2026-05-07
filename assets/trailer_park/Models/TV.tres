@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bgq17bjvwurp4"]
+
+[ext_resource type="Texture2D" uid="uid://brlkbjlpubjki" path="res://assets/trailer_park/Textures/TV.png" id="1_metto"]
+
+[resource]
+resource_name = "TV"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_metto")
+emission_enabled = true

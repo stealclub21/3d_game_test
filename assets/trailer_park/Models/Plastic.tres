@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://c1mcc4115ohhj"]
+
+[ext_resource type="Texture2D" uid="uid://b8ss3wu51x3rq" path="res://assets/trailer_park/Textures/Plastic.jpg" id="1_68qab"]
+
+[resource]
+resource_name = "Plastic"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_68qab")
+emission_enabled = true

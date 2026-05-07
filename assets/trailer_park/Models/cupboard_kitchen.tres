@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bc66k2gxm5d78"]
+
+[ext_resource type="Texture2D" uid="uid://dr1rj6im73dif" path="res://assets/trailer_park/Textures/cupboard_kitchen.png" id="1_fp5bo"]
+
+[resource]
+resource_name = "cupboard_kitchen"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_fp5bo")
+emission_enabled = true

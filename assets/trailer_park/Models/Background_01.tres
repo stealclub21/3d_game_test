@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://htlbgxqlpwso"]
+
+[ext_resource type="Texture2D" uid="uid://db08iucuxek47" path="res://assets/trailer_park/Textures/Background_01.png" id="1_5rb0d"]
+
+[resource]
+resource_name = "Background_01"
+transparency = 4
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_5rb0d")
+emission_enabled = true

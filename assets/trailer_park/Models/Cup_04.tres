@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cumwcqe3mf8rh"]
+
+[resource]
+resource_name = "Cup_04"
+vertex_color_use_as_albedo = true
+emission_enabled = true

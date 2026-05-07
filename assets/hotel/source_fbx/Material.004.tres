@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://brjn3rp47oj3r"]
+
+[ext_resource type="Texture2D" uid="uid://tu23sovuoik6" path="res://assets/hotel/texture/hallway_floor.png" id="1_ydtn6"]
+
+[resource]
+resource_name = "Material.004"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_ydtn6")
+emission_enabled = true

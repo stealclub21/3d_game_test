@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://c3epxnsju7t0q"]
+
+[ext_resource type="Texture2D" uid="uid://bt8vka8afu2bm" path="res://assets/trailer_park/Textures/Dishes.png" id="1_8hrsd"]
+
+[resource]
+resource_name = "Dishes"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_8hrsd")
+emission_enabled = true

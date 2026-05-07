@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://dnxksywt80mfu"]
+
+[ext_resource type="PackedScene" uid="uid://dpg0jt48drvwy" path="res://scene/inventory/inventory_gui.tscn" id="1_xg3ol"]
+
+[node name="UI" type="CanvasLayer" unique_id=1813462646]
+
+[node name="inventory" type="Control" parent="." unique_id=628270199]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="inventory_gui" parent="inventory" unique_id=782675307 instance=ExtResource("1_xg3ol")]
+layout_mode = 0

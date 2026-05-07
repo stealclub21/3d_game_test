@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dym8335luysjd"]
+
+[ext_resource type="Texture2D" uid="uid://bylauhwe55bn7" path="res://assets/trailer_park/Textures/knife _holder.png" id="1_pa5bt"]
+
+[resource]
+resource_name = "knife _holder"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_pa5bt")
+emission_enabled = true

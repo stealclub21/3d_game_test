@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dr6yukgq1upl1"]
+
+[ext_resource type="Texture2D" uid="uid://dsn04trvlejjd" path="res://assets/hotel/texture/hallway_ceiling1.png" id="1_hn8p8"]
+
+[resource]
+resource_name = "Material.005"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_hn8p8")
+emission_enabled = true

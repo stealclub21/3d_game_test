@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://b5cjntdpliyuu"]
+
+[ext_resource type="Texture2D" uid="uid://cb2dkofvtpfdq" path="res://assets/trailer_park/Textures/Photo_frame.png" id="1_nw8bp"]
+
+[resource]
+resource_name = "Photo_frame"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_nw8bp")
+emission_enabled = true

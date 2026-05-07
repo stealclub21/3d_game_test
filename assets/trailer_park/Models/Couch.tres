@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://b3ne3yas4e82k"]
+
+[ext_resource type="Texture2D" uid="uid://3fxlu5k6lteo" path="res://assets/trailer_park/Textures/Couch.png" id="1_g2h7j"]
+
+[resource]
+resource_name = "Couch"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_g2h7j")
+emission_enabled = true

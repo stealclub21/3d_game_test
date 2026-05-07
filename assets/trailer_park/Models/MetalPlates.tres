@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://7rwotfi8j2yv"]
+
+[ext_resource type="Texture2D" uid="uid://4y5e52ols6ph" path="res://assets/trailer_park/Textures/MetalPlates.jpg" id="1_5sh7f"]
+
+[resource]
+resource_name = "MetalPlates"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_5sh7f")
+emission_enabled = true

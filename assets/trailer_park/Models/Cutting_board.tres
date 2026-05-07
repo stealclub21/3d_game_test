@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://c23no8qdk70dd"]
+
+[ext_resource type="Texture2D" uid="uid://cwo4wpg6lu46y" path="res://assets/trailer_park/Textures/Cutting_board.png" id="1_liqlt"]
+
+[resource]
+resource_name = "Cutting_board"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_liqlt")
+emission_enabled = true

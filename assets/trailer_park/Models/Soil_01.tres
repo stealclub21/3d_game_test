@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cdlxpcp43mvmi"]
+
+[ext_resource type="Texture2D" uid="uid://u3tmphrcc1tv" path="res://assets/trailer_park/Textures/Soil_01.png" id="1_7djkw"]
+
+[resource]
+resource_name = "Soil_01"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_7djkw")
+emission_enabled = true

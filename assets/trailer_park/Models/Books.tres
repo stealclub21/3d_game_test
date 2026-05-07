@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://blltw5hx07xh8"]
+
+[ext_resource type="Texture2D" uid="uid://cwrffq0te8wun" path="res://assets/trailer_park/Textures/Books.png" id="1_cmko0"]
+
+[resource]
+resource_name = "Books"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_cmko0")
+emission_enabled = true

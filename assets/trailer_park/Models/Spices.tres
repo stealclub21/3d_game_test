@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cv77o3jvdfs0g"]
+
+[ext_resource type="Texture2D" uid="uid://dhprbrw720ren" path="res://assets/trailer_park/Textures/Spices.png" id="1_b448r"]
+
+[resource]
+resource_name = "Spices"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_b448r")
+emission_enabled = true

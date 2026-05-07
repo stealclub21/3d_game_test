@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://loqscq4cko3v"]
+
+[ext_resource type="Texture2D" uid="uid://brq8qtc7hmx46" path="res://assets/trailer_park/Textures/Refrigerator.png" id="1_0hmp6"]
+
+[resource]
+resource_name = "Refrigerator"
+transparency = 4
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_0hmp6")
+emission_enabled = true

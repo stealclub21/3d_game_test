@@ -1,0 +1,38 @@
+[gd_scene load_steps=3 format=3 uid="uid://dpg0jt48drvwy"]
+
+[ext_resource type="Script" uid="uid://skmjrppvqbhy" path="res://script/inventory/gui/inventory_gui.gd" id="1_a33t4"]
+[ext_resource type="PackedScene" uid="uid://553kpcrktroa" path="res://scene/inventory/slot_gui.tscn" id="2_afybo"]
+
+[node name="inventory_gui" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_a33t4")
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="GridContainer" type="GridContainer" parent="MarginContainer"]
+layout_mode = 2
+columns = 6
+
+[node name="slot_gui" parent="MarginContainer/GridContainer" instance=ExtResource("2_afybo")]
+layout_mode = 2
+
+[node name="slot_gui2" parent="MarginContainer/GridContainer" instance=ExtResource("2_afybo")]
+layout_mode = 2
+
+[node name="slot_gui3" parent="MarginContainer/GridContainer" instance=ExtResource("2_afybo")]
+layout_mode = 2
+
+[node name="slot_gui4" parent="MarginContainer/GridContainer" instance=ExtResource("2_afybo")]
+layout_mode = 2
+
+[node name="slot_gui5" parent="MarginContainer/GridContainer" instance=ExtResource("2_afybo")]
+layout_mode = 2
+
+[node name="slot_gui6" parent="MarginContainer/GridContainer" instance=ExtResource("2_afybo")]
+layout_mode = 2

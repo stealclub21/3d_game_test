@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://buwwys7f56cai"]
+
+[ext_resource type="Texture2D" uid="uid://cida2m6i8utmb" path="res://assets/hotel/texture/sofa_chair_D.png" id="1_j71kx"]
+
+[resource]
+resource_name = "Material.001"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_j71kx")
+emission_enabled = true

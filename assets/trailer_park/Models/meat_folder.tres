@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://50bg4ajlvq5a"]
+
+[ext_resource type="Texture2D" uid="uid://cluky5jbhy6hh" path="res://assets/trailer_park/Textures/meat_folder.png" id="1_3su5x"]
+
+[resource]
+resource_name = "meat_folder"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_3su5x")
+emission_enabled = true

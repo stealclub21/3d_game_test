@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://couinomujo3vc"]
+
+[ext_resource type="Texture2D" uid="uid://j76l1prs72rn" path="res://assets/hotel/texture/plant.png" id="1_r0for"]
+
+[resource]
+resource_name = "Material.008"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_r0for")
+emission_enabled = true

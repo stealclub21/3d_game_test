@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bk3laoowgs7if"]
+
+[ext_resource type="Texture2D" uid="uid://bojckv3rr8oys" path="res://assets/hotel/texture/carpet3.png" id="1_tctx4"]
+
+[resource]
+resource_name = "room_carpet"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_tctx4")
+emission_enabled = true

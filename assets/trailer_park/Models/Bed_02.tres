@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://b3ne0g4qyx14l"]
+
+[ext_resource type="Texture2D" uid="uid://cgci1of7ps1ar" path="res://assets/trailer_park/Textures/Bed_02.png" id="1_023ef"]
+
+[resource]
+resource_name = "Bed_02"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_023ef")
+emission_enabled = true

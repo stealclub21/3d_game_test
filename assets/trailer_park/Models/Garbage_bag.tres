@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cxexicfoxsfh"]
+
+[ext_resource type="Texture2D" uid="uid://c0bxhm5ihdccs" path="res://assets/trailer_park/Textures/Garbage_bag.png" id="1_4bblr"]
+
+[resource]
+resource_name = "Garbage_bag"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_4bblr")
+emission_enabled = true

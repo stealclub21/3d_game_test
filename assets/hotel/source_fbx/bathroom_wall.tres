@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://sin0mmqko6sl"]
+
+[ext_resource type="Texture2D" uid="uid://cbcjcbmfhjpeh" path="res://assets/hotel/texture/bathroom_trim__D.png" id="1_0kdga"]
+
+[resource]
+resource_name = "bathroom_wall"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_0kdga")
+emission_enabled = true

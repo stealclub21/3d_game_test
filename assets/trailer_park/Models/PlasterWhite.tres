@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cds4gjrvw8av2"]
+
+[ext_resource type="Texture2D" uid="uid://c5mp0mjjlbp" path="res://assets/trailer_park/Textures/PlasterWhite.jpg" id="1_5ocqg"]
+
+[resource]
+resource_name = "PlasterWhite"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_5ocqg")
+emission_enabled = true

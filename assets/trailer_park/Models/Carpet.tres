@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://boj5lkl0hjqyq"]
+
+[ext_resource type="Texture2D" uid="uid://ct12crw62jprg" path="res://assets/trailer_park/Textures/Carpet.jpg" id="1_q7b5a"]
+
+[resource]
+resource_name = "Carpet"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_q7b5a")
+emission_enabled = true

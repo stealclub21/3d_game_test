@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://ch6qnt2bkdw3i"]
+
+[resource]
+resource_name = "dresesr"
+vertex_color_use_as_albedo = true
+emission_enabled = true

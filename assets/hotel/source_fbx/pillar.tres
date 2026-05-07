@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://75k2n48jxux1"]
+
+[ext_resource type="Texture2D" uid="uid://c0j0oga34n1r0" path="res://assets/hotel/texture/pillar.png" id="1_gqwrg"]
+
+[resource]
+resource_name = "pillar"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_gqwrg")
+emission_enabled = true

@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://o8gpv0a1wcj7"]
+
+[ext_resource type="PackedScene" uid="uid://v8kixmigh273" path="res://assets/hotel/source_fbx/hotel_tv.fbx" id="1_1wqvp"]
+
+[node name="hotel_tv" unique_id=1455795022 instance=ExtResource("1_1wqvp")]

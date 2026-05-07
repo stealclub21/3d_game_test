@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://c1deis0bj1im1"]
+
+[ext_resource type="Texture2D" uid="uid://dsmtha8v32yl6" path="res://assets/trailer_park/Textures/Stove.png" id="1_iveo2"]
+
+[resource]
+resource_name = "Stove"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_iveo2")
+emission_enabled = true

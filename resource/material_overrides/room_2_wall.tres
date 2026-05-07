@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dor401h1ybh1h"]
+
+[ext_resource type="Texture2D" uid="uid://cqlmlo548pox0" path="res://assets/hotel/texture/wallpaper7.png" id="1_1g4c4"]
+
+[resource]
+resource_name = "room_wall"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_1g4c4")
+emission_enabled = true

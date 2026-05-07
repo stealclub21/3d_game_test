@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://datqw3f6nue8f"]
+
+[ext_resource type="Texture2D" uid="uid://k3v5v06e85rv" path="res://assets/trailer_park/Textures/alarm_clock_01.png" id="1_e7mnn"]
+
+[resource]
+resource_name = "alarm_clock_01"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_e7mnn")
+emission_enabled = true

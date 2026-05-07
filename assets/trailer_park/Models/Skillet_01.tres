@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dphaykxdcb87o"]
+
+[ext_resource type="Texture2D" uid="uid://bu74y0gsyhi3q" path="res://assets/trailer_park/Textures/Skillet_01.png" id="1_biqr1"]
+
+[resource]
+resource_name = "Skillet_01"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_biqr1")
+emission_enabled = true

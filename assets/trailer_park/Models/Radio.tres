@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bfb5vt04n3ng6"]
+
+[ext_resource type="Texture2D" uid="uid://b7d6g2pr0fkr8" path="res://assets/trailer_park/Textures/Radio.png" id="1_l5o0d"]
+
+[resource]
+resource_name = "Radio"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_l5o0d")
+emission_enabled = true

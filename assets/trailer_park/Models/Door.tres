@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://d4knjmygjpduq"]
+
+[ext_resource type="Texture2D" uid="uid://dphccasqe67nb" path="res://assets/trailer_park/Textures/Door.jpg" id="1_rq4f8"]
+
+[resource]
+resource_name = "Door"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_rq4f8")
+emission_enabled = true

@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bh3bd71lgk07l"]
+
+[ext_resource type="Texture2D" uid="uid://brjsx0krs6165" path="res://assets/trailer_park/Textures/olive_oil.png" id="1_afu47"]
+
+[resource]
+resource_name = "olive_oil"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_afu47")
+emission_enabled = true

@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://dmubxcjwvgn0d"]
+
+[ext_resource type="Script" uid="uid://d2yvhbwjnqvt6" path="res://script/interactable/object/holdable_object.gd" id="1_jtm26"]
+[ext_resource type="PackedScene" uid="uid://o8gpv0a1wcj7" path="res://scene/----test_obj----/inh_scn/hotel_tv.tscn" id="2_jtm26"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_jtm26"]
+
+[node name="holdable_tv" type="RigidBody3D" unique_id=1551571072]
+script = ExtResource("1_jtm26")
+
+[node name="hotel_tv" parent="." unique_id=1455795022 instance=ExtResource("2_jtm26")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=784011899]
+transform = Transform3D(1.653552, 0, 0, 0, 1.1117355, 0, 0, 0, 0.2905888, 0.011929274, 0.5346706, 0.05019301)
+shape = SubResource("BoxShape3D_jtm26")

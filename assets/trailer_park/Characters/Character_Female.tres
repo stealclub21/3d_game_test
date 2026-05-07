@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://35wnp4th05lv"]
+
+[ext_resource type="Texture2D" uid="uid://cgbvf3p03hbn4" path="res://assets/trailer_park/Characters/Character_Female.png" id="1_hyqp8"]
+
+[resource]
+resource_name = "Character_Female"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_hyqp8")
+emission_enabled = true

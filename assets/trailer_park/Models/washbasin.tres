@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dnen0cwu4u3jv"]
+
+[ext_resource type="Texture2D" uid="uid://c7qqwmm3tvki2" path="res://assets/trailer_park/Textures/washbasin.png" id="1_a8734"]
+
+[resource]
+resource_name = "washbasin"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_a8734")
+emission_enabled = true

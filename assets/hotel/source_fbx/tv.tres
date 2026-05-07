@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://criemm8qgbae7"]
+
+[ext_resource type="Texture2D" uid="uid://dh80kkjdk8soc" path="res://assets/hotel/texture/tv.png" id="1_hrck6"]
+
+[resource]
+resource_name = "tv"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_hrck6")
+emission_enabled = true

@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://diba086djoluw"]
+
+[ext_resource type="Texture2D" uid="uid://bawpie0dsqro4" path="res://assets/trailer_park/Textures/TilesPlain.jpg" id="1_eirls"]
+
+[resource]
+resource_name = "TilesPlain"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_eirls")
+emission_enabled = true

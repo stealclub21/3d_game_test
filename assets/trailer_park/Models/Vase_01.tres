@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://c0e3c6nqo3hxv"]
+
+[ext_resource type="Texture2D" uid="uid://c646cdk1c3e0b" path="res://assets/trailer_park/Textures/Vase_01.png" id="1_nve1x"]
+
+[resource]
+resource_name = "Vase_01"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_nve1x")
+emission_enabled = true

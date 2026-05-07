@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://f67eteihwvjy"]
+
+[ext_resource type="Texture2D" uid="uid://1xl7s0012qfm" path="res://assets/trailer_park/Textures/Blender.png" id="1_boxho"]
+
+[resource]
+resource_name = "Blender"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_boxho")
+emission_enabled = true

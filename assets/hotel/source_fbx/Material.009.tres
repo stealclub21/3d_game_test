@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bo284602dem1d"]
+
+[ext_resource type="Texture2D" uid="uid://dxeguirkl175y" path="res://assets/hotel/texture/lamp.png" id="1_qd18w"]
+
+[resource]
+resource_name = "Material.009"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_qd18w")
+emission_enabled = true

@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://csietj8a18ver"]
+
+[ext_resource type="Texture2D" uid="uid://dhim3pgisjgja" path="res://assets/trailer_park/Textures/Trees_02.png" id="1_nskbg"]
+
+[resource]
+resource_name = "Trees_02"
+transparency = 4
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_nskbg")
+emission_enabled = true

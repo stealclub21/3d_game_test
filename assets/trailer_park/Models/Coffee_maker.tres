@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bmn7yhxqd3mad"]
+
+[ext_resource type="Texture2D" uid="uid://c33e8hjlbm5x0" path="res://assets/trailer_park/Textures/Coffee_maker.png" id="1_gm7qm"]
+
+[resource]
+resource_name = "Coffee_maker"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_gm7qm")
+emission_enabled = true

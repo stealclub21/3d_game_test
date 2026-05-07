@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bl51tsgm8d7rl"]
+
+[ext_resource type="Texture2D" uid="uid://d10d3wafnx8i0" path="res://assets/trailer_park/Textures/Antenna.png" id="1_3srvh"]
+
+[resource]
+resource_name = "Antenna"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_3srvh")
+emission_enabled = true

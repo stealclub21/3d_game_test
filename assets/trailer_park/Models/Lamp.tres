@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://d0fg4jm2rc023"]
+
+[ext_resource type="Texture2D" uid="uid://cqnqr5fvtb220" path="res://assets/trailer_park/Textures/Lamp.png" id="1_3enms"]
+
+[resource]
+resource_name = "Lamp"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_3enms")
+emission_enabled = true

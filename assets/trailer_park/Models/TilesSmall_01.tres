@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://d0n5cjmtqo77b"]
+
+[ext_resource type="Texture2D" uid="uid://wc4khcfloflj" path="res://assets/trailer_park/Textures/TilesSmall_01.jpg" id="1_mutgv"]
+
+[resource]
+resource_name = "TilesSmall_01"
+vertex_color_use_as_albedo = true
+albedo_texture = ExtResource("1_mutgv")
+emission_enabled = true
